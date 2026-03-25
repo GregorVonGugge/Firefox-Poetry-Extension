@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Poetry Extension",
+    "version": "1.0",
+    "description": "Allows the user to press TAB to open up a new tab containing a random poem from the Poetry Foundation website.",
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ],
+    "commands": {
+        "summon-poem": {
+            "suggested_key": {
+                "default": "Ctrl+Shift+Y"
+            },
+            "description": "Opens up a new tab to a random poem found on the Poetry Foundation's webstie."
+        }
+    },
+    "background": {
+        "scripts": ["script.js"],
+        "type": "classic"
+    }
+}
